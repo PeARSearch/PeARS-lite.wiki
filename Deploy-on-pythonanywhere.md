@@ -1,5 +1,7 @@
 # How to deploy PeARS-lite on pythonanywhere
 
+**IMPORTANT: this guide will help you deploy an instance of PeARS-lite on pythonanywhere. Please be aware that depending on your jurisdiction, the public display of snippets may or may not be legal. Inform yourself before making your instance public. The PeARS project declines all responsibility for the public use of its software.**
+
 * Clone the repository in your pythonanywhere space:
 
 ```
