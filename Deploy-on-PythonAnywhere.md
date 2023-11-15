@@ -33,10 +33,10 @@ if path not in sys.path:
 from app import app as application
 ```
 
-* A couple of changes will be needed to your *app/__init__.py* file.
+* A couple of changes will be needed to your *app/\_\_init\_\_.py* file, to make your paths compatible with the PythonAnywhere setup. We provide an alternative *app/\_\_init\_\_.py* template which you can use for your own purposes, under *app/\_\_init_for_pythonanywhere\_\_.py*. You should copy its content into the original *app/\_\_init\_\_.py* and make sure to replace all instances of <your\_username> with your Python Anywhere username. (Also check the paths, in case you did not install PeARS-lite in your home directory.)
 
-* Add the link to your static files.
+* Under 'Virtualenvs', link to your virtualenv. The path should be similar to */home/<your_username>/.virtualenvs/PeARS-lite* if you used the *mkvirtualenv* method we showed above.
 
-* Link to your virtualenv.
+* Edit the section 'Static files'. You should add a URL */static/* and link it to your static directory, which will be something like */home/<your\_username>/PeARS-lite/app/static/*.
 
-* We recommend to force https for your app.
+* We recommend to force https for your app by activating the relevant option at the bottom of the Web app page.
